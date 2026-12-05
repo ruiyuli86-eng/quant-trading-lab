@@ -1,0 +1,4 @@
+{"side": "buy", "dry_run": false, "mint": "FionaDemoMint1111111111111111111111111111111", "symbol": "FIONA", "sol": 0.1, "tokens": 1000000, "tx": "SYNTHETIC_TX_0", "api": "fixture", "ts": "2026-01-01T10:00:00+08:00"}
+{"side": "sell", "dry_run": false, "mint": "FionaDemoMint1111111111111111111111111111111", "symbol": "FIONA", "sol": 0.1, "tokens": 1000000, "tx": "SYNTHETIC_TX_1", "api": "fixture", "ts": "2026-01-01T10:01:00+08:00", "pnl_sol": -0.01, "reasons": ["sl_hard"]}
+{"side": "buy", "dry_run": false, "mint": "DopeDemoMint11111111111111111111111111111111", "symbol": "DOPE", "sol": 0.1, "tokens": 1000000, "tx": "SYNTHETIC_TX_2", "api": "fixture", "ts": "2026-01-01T10:02:00+08:00"}
+{"side": "buy", "dry_run": false, "mint": "MihaoDemoMint1111111111111111111111111111111", "symbol": "mihao", "sol": 0.1, "tokens": 1000000, "tx": "SYNTHETIC_TX_3", "api": "fixture", "ts": "2026-01-01T10:03:00+08:00"}

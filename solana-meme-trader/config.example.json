@@ -1,0 +1,70 @@
+{
+  "buy_sol": 0.1,
+  "min_reserve_sol": 0.02,
+  "max_open_positions": 3,
+  "daily_loss_limit_sol": 0.3,
+  "min_score": 65,
+  "max_slippage_bps": 500,
+  "priority_fee_lamports": 100000,
+  "timezone": "Asia/Shanghai",
+  "position_check_seconds": 30,
+  "scan_interval_seconds": 600,
+  "dedup_seconds": 43200,
+  "rpc_urls": [
+    "https://api.mainnet-beta.solana.com",
+    "https://solana-rpc.publicnode.com"
+  ],
+  "jupiter": {
+    "order_urls": [
+      "https://api.jup.ag/swap/v2/order",
+      "https://lite-api.jup.ag/swap/v2/order"
+    ],
+    "execute_urls": [
+      "https://api.jup.ag/swap/v2/execute",
+      "https://lite-api.jup.ag/swap/v2/execute"
+    ],
+    "quote_urls": [
+      "https://lite-api.jup.ag/swap/v1/quote",
+      "https://api.jup.ag/swap/v1/quote"
+    ],
+    "swap_urls": [
+      "https://lite-api.jup.ag/swap/v1/swap",
+      "https://api.jup.ag/swap/v1/swap"
+    ],
+    "price_url": "https://api.jup.ag/price/v3"
+  },
+  "tp_sl": {
+    "hard_stop_pct": -30,
+    "levels": [
+      {
+        "multiple": 2,
+        "sell_original_pct": 50
+      },
+      {
+        "multiple": 3,
+        "sell_original_pct": 25
+      },
+      {
+        "multiple": 5,
+        "sell_original_pct": 15
+      }
+    ],
+    "keep_original_pct": 10,
+    "after_tp2_stop": "max(breakeven, peak * 0.75)",
+    "trail_retrace_pct": 25
+  },
+  "sol_mint": "So11111111111111111111111111111111111111112",
+  "usdc_mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+  "pause_new_buys": true,
+  "pause_new_sells": true,
+  "tx_confirm_timeout_seconds": 60,
+  "max_tx_fee_lamports": 1000000,
+  "rent_buffer_lamports": 5000000,
+  "run_mode": "OBSERVE",
+  "console": {
+    "host": "127.0.0.1",
+    "port": 8787
+  },
+  "db_path": "trader.db",
+  "max_exposure_sol": 0.3
+}

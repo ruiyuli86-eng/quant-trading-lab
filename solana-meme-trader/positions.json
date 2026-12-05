@@ -1,0 +1,59 @@
+{
+  "open": {
+    "MihaoDemoMint1111111111111111111111111111111": {
+      "symbol": "mihao",
+      "mint": "MihaoDemoMint1111111111111111111111111111111",
+      "url": "https://dexscreener.com/solana/example",
+      "entry_time": "2026-01-01T10:00:00+08:00",
+      "entry_tx": "SYNTHETIC_mihao",
+      "cost_sol": 0.1,
+      "original_amount": 1000000,
+      "remaining_amount": 1000000,
+      "decimals": 6,
+      "avg_price_sol": 1e-07,
+      "peak_price_sol": 1.1e-07,
+      "tp2_done": false,
+      "tp3_done": false,
+      "tp5_done": false,
+      "trailing_active": false,
+      "sl_price_sol": 7e-08
+    },
+    "DopeDemoMint11111111111111111111111111111111": {
+      "symbol": "DOPE",
+      "mint": "DopeDemoMint11111111111111111111111111111111",
+      "url": "https://dexscreener.com/solana/example",
+      "entry_time": "2026-01-01T10:00:00+08:00",
+      "entry_tx": "SYNTHETIC_DOPE",
+      "cost_sol": 0.1,
+      "original_amount": 1000000,
+      "remaining_amount": 1000000,
+      "decimals": 6,
+      "avg_price_sol": 1e-07,
+      "peak_price_sol": 1.1e-07,
+      "tp2_done": false,
+      "tp3_done": false,
+      "tp5_done": false,
+      "trailing_active": false,
+      "sl_price_sol": 7e-08
+    },
+    "FionaDemoMint1111111111111111111111111111111": {
+      "symbol": "FIONA",
+      "mint": "FionaDemoMint1111111111111111111111111111111",
+      "url": "https://dexscreener.com/solana/example",
+      "entry_time": "2026-01-01T10:00:00+08:00",
+      "entry_tx": "SYNTHETIC_FIONA",
+      "cost_sol": 0.1,
+      "original_amount": 1000000,
+      "remaining_amount": 1000000,
+      "decimals": 6,
+      "avg_price_sol": 1e-07,
+      "peak_price_sol": 1.1e-07,
+      "tp2_done": false,
+      "tp3_done": false,
+      "tp5_done": false,
+      "trailing_active": false,
+      "sl_price_sol": 7e-08
+    }
+  },
+  "closed": []
+}
